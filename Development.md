@@ -74,7 +74,7 @@ First, make sure you have studied the [`README.md`](https://github.com/Synch-Liv
      <br/>
      Use a PowerShell Terminal to add CONFIG_PATH to the Environment Variables. Remember to replace [FULL PATH]!
      ```zsh
-     [Environment]::SetEnvironmentVariable("CONFIG_PATH", "_[FULL PATH]_\camera\config\default.yml", "User")
+     [Environment]::SetEnvironmentVariable("CONFIG_PATH", "[FULL PATH]\camera\config\default.yml", "User")
      ```
      Restart the PowerShell terminal. Check that CONFIG_PATH has been added correctly:
      ```zsh
