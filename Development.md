@@ -71,9 +71,13 @@ pip install -e .
    python3 camera/server/server.py local
    ```
    Instructions for Windows users:
+   Set Environmental Variables in a PowerShell terminal. Remember to replace [FULL PATH]!
    ```zsh
-   Set Environmental Variables in PowerShell:
    [Environment]::SetEnvironmentVariable("CONFIG_PATH", "_[FULL PATH]_\camera\config\default.yml", "User")
+   ```
+   Run the server:
+   ```zsh
+   python camera/server/server.py local
    ```
 
 8. Visit page at `localhost:8888` and <u>Start tracking</u>.
