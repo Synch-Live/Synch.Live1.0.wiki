@@ -34,26 +34,26 @@ First, make sure you have studied the [`README.md`](https://github.com/Synch-Liv
 1. Make sure you have Python 3.7+ installed and a virtualisation solution (`venv`, `pyenv`, `pipenv` etc).
 
 2. Clone the repository
-```zsh
-git clone git@github.com:Synch-Live/Synch.Live1.0.git
-```
+   ```zsh
+   git clone git@github.com:Synch-Live/Synch.Live1.0.git
+   ```
 
 3. Install the Python requirements in an environment, e.g. in `pipenv`, and enter that environment. The [`requirements.txt`](https://github.com/Synch-Live/Synch.Live1.0/blob/main/python/camera/requirements.txt) is in `python/camera` and lists all the necessary packages. 
-```zsh
-cd Synch.Live1.0/python/camera
-pipenv install -r requirements.txt
-pipenv shell
-```
+   ```zsh
+   cd Synch.Live1.0/python/camera
+   pipenv install -r requirements.txt
+   pipenv shell
+   ```
 4. Install the `camera` Python package from the root `python` folder
-```zsh
-cd ..
-pip install -e .
-```
-> **Note**: this project could be turned into an official Pip package available on PyPi.
+   ```zsh
+   cd ..
+   pip install -e .
+   ```
+   > **Note**: this project could be turned into an official Pip package available on PyPi.
 
 5. To run a local server mocking the PiCamera, you can use some video footage from `media/video/`, or your webcam. 
 
-> **Note**: the webcam has only been tested on Linux.
+   > **Note**: the webcam has only been tested on Linux.
 
 6. Create a config for local dev, or use an [existing one](https://c.com/Synch-Live/Synch.Live1.0/blob/main/python/camera/config/generic-camera.yml). To use webcam, set `CAMERA: 0` and to use a video set `CAMERA: ../media/video/1.avi`. If you're using webcam, you may want to change `TASK: emergence` to `TASK: ''` in the config, as the system misbehaves when it's asked to compute emergence on video that does not look as expected.  
 
