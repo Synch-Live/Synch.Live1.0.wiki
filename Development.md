@@ -59,7 +59,7 @@ pip install -e .
 
 7. Enable the config via environment variable, and run the server
    <br/>
-   Instructions for <u>Mac</u> users:
+   Instructions for <u>Linux/Mac</u> users:
 
    ```zsh
    CONFIG_PATH='./camera/config/default.yml' python3 camera/server/server.py local
