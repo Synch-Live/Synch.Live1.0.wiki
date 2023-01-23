@@ -59,27 +59,27 @@ First, make sure you have studied the [`README.md`](https://github.com/Synch-Liv
 
 7. Enable the config via environment variable, and run the server
    <br/>
-   Instructions for <u>Linux/Mac</u> users:
+   * Instructions for <u>Linux/Mac</u> users:
 
-   ```zsh
-   CONFIG_PATH='./camera/config/default.yml' python3 camera/server/server.py local
-   ```
-   or 
+     ```zsh
+     CONFIG_PATH='./camera/config/default.yml' python3 camera/server/server.py local
+     ```
+     or 
    
-   ```zsh
-   export CONFIG_PATH='./camera/config/default.yml'
-   python3 camera/server/server.py local
-   ```
-   Instructions for <u>Windows</u> users:
-   <br/>
-   Set Environmental Variables in a PowerShell terminal. Remember to replace [FULL PATH]!
-   ```zsh
-   [Environment]::SetEnvironmentVariable("CONFIG_PATH", "_[FULL PATH]_\camera\config\default.yml", "User")
-   ```
-   Run the server:
-   ```zsh
-   python camera/server/server.py local
-   ```
+     ```zsh
+     export CONFIG_PATH='./camera/config/default.yml'
+     python3 camera/server/server.py local
+     ```
+   * Instructions for <u>Windows</u> users:
+     <br/>
+     Set Environmental Variables in a PowerShell terminal. Remember to replace [FULL PATH]!
+     ```zsh
+     [Environment]::SetEnvironmentVariable("CONFIG_PATH", "_[FULL PATH]_\camera\config\default.yml", "User")
+     ```
+     Run the server:
+     ```zsh
+     python camera/server/server.py local
+     ```
 
 8. Visit page at `localhost:8888` and <u>Start tracking</u>.
 
