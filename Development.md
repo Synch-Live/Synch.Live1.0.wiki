@@ -138,27 +138,27 @@ The live experimental environment consists of an observer and at least two playe
     
 3. Hosts
     - make sure the [hosts]() file used by Synch.Live is included in your hosts e.g. on Linux and Mac is `/etc/hosts`. With this you'll be able to e.g. ping the desired component without having to type its IP
-```zsh
-ping observer
-```
+   ```zsh
+   ping observer
+   ```
 
 ### Observer
 
 1. Make sure that the ribbon cable is in place, and that the ball mount and the screw are tightly set together.
 2. Power on the observer with a USB-C cable. Best to use a high quality charging cable like the ones that support Fast Charge on mobiles. The observer turns on automatically as soon as it is connected to power.
 3. SSH into observer
-```
-ssh pi@observer
-```
+   ```
+   ssh pi@observer
+   ```
 4. Install the `camera` Python package from the home folder (this should only be done when the codebase changes, but is not required for every run)
-```
-cd ~
-pip install -e .
-```
+   ```
+   cd ~
+   pip install -e .
+   ```
 5. Start server with default config, or set `CONFIG_PATH` environment variable if another config is desired.
-```
-python3 camera/server/server.py local
-```
+   ```
+   python3 camera/server/server.py local
+   ```
 6. Visit page at `localhost:8888` and <u>Start tracking</u>.
 
 7. To calibrate zoom and focus one needs to manually turn the wheels on the [varifocal lens](https://thepihut.com/collections/raspberry-pi-camera-lenses/products/c-mount-lens-for-raspberry-pi-hq-camera-2-8-12mm-varifocal). 
@@ -171,23 +171,23 @@ python3 camera/server/server.py local
 ### Player
 1. Make sure battery is charged, and plug the Pi in the battery via USB. You may need to turn on the battery and the hat will boot. At the time of writing, at least the pilot light should turn on at boot.
 2. SSH into player
-```
-ssh pi@player5
-```
+   ```
+   ssh pi@player5
+   ```
 3. Test lights, by running `wait.py` on the hat and choosing one of `pilot`, `rainbow`, `breathe`, or `exposure`. To stop it and turn off lights you need to interrupt and run `stop.py` afterwards.
-```
-python3 leds/wait.py rainbow
-python3 leds/stop.py
-```
+   ```
+   python3 leds/wait.py rainbow
+   python3 leds/stop.py
+   ```
 
 4. Test timings. To check that two hats are synchronised enough, one could run `mockloop.py` at the same time on both hats, either manually or via Ansible (set `MINUTE` to the time the blinking should start). See also the Ansible [`README.md`](https://c.com/Synch-Live/Synch.Live1.0/blob/main/python/camera/config/generic-camera.yml).
-```zsh
-python3 leds/mockloop.py
-```
-```zsh
-ansible-playbook sync_time.yml -t experiment -f 10
-ansible-playbook test_lights.yml -t schedule -f 10 --extra-vars MINUTE=30
-```
+   ```zsh
+   python3 leds/mockloop.py
+   ```
+   ```zsh
+   ansible-playbook sync_time.yml -t experiment -f 10
+   ansible-playbook test_lights.yml -t schedule -f 10 --extra-vars MINUTE=30
+   ```
 
 
 ### SSH config (Linux)
