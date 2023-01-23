@@ -59,7 +59,7 @@ pip install -e .
 
 7. Enable the config via environment variable, and run the server
    <br/>
-   Instructions for Mac users:
+   Instructions for <u>Mac</u> users:
 
    ```zsh
    CONFIG_PATH='./camera/config/default.yml' python3 camera/server/server.py local
@@ -70,7 +70,8 @@ pip install -e .
    export CONFIG_PATH='./camera/config/default.yml'
    python3 camera/server/server.py local
    ```
-   Instructions for Windows users:
+   Instructions for <u>Windows</u> users:
+   <br/>
    Set Environmental Variables in a PowerShell terminal. Remember to replace [FULL PATH]!
    ```zsh
    [Environment]::SetEnvironmentVariable("CONFIG_PATH", "_[FULL PATH]_\camera\config\default.yml", "User")
