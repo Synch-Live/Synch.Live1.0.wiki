@@ -72,10 +72,15 @@ First, make sure you have studied the [`README.md`](https://github.com/Synch-Liv
      ```
    * Instructions for <u>Windows</u> users:
      <br/>
-     Set Environmental Variables in a PowerShell terminal. Remember to replace [FULL PATH]!
+     Use a PowerShell Terminal to add CONFIG_PATH to the Environment Variables. Remember to replace [FULL PATH]!
      ```zsh
      [Environment]::SetEnvironmentVariable("CONFIG_PATH", "_[FULL PATH]_\camera\config\default.yml", "User")
      ```
+     Restart the PowerShell terminal. Check that CONFIG_PATH has been added correctly:
+     ```zsh
+     Get-ChildItem Env:
+     ```
+
      Run the server:
      ```zsh
      python camera/server/server.py local
