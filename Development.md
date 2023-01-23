@@ -94,22 +94,24 @@ First, make sure you have studied the [`README.md`](https://github.com/Synch-Liv
 
 The local environment for the hats is useful for refactoring and adding new features such as blinking patterns and timings. The abstract class `Headset` in [`headset.py`](https://github.com/Synch-Live/Synch.Live1.0/blob/main/python/leds/headset.py) allows mocking a headset object and will print colour changes to logs, so it can be used as a testing ground before adding various features to the hat. 
 
-> **Note**: as one of the projects consists in creating a webserver on the hat, the local environment will become more and more useful to mock said web server and test that the headset responds to commands issued from webserver.
+> **Note**: as one of the projects consists in creating a webserver on the hat, the local environment will become more and more useful to mock said web server and test that the headset responds to commands issued from webserver.  
+
+> **Note**: Skip steps 1 and 2 if you have followed the above tutorial for the Observer.
 
 1. Make sure you have Python 3.7+ installed and a virtualisation solution (`venv`, `pyenv`, `pipenv` etc).
 
-2. Clone the repository
-```zsh
-git clone git@github.com:Synch-Live/Synch.Live1.0.git
-```
+2. Clone the repository (if not done previously)
+   ```zsh
+   git clone git@github.com:Synch-Live/Synch.Live1.0.git
+   ```
 
 3. Install the Python requirements in an environment, e.g. in `pipenv`, and enter that environment. The [`requirements.txt`](https://github.com/Synch-Live/Synch.Live1.0/blob/main/python/camera/requirements.txt) is in `python/camera` and lists all the necessary packages. 
-```zsh
-cd Synch.Live1.0/python/leds
-pipenv install -r requirements.txt
-pipenv shell
-```
-> **Note**: this project could be turned into an official Pip package available on PyPi.
+   ```zsh
+   cd Synch.Live1.0/python/leds
+   pipenv install -r requirements.txt
+   pipenv shell
+   ```
+   > **Note**: this project could be turned into an official Pip package available on PyPi.
 
 4. In production, `experiment.py` is run every time an experiment starts. Alternatively, [`mockloop.py`](https://github.com/Synch-Live/Synch.Live1.0/blob/main/python/leds/mockloop.py) contains an example of using the `Headset` abstract class to mock player hat behaviour.
 
