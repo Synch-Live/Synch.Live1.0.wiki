@@ -58,14 +58,18 @@ pip install -e .
 6. Create a config for local dev, or use an [existing one](https://c.com/Synch-Live/Synch.Live1.0/blob/main/python/camera/config/generic-camera.yml). To use webcam, set `CAMERA: 0` and to use a video set `CAMERA: ../media/video/1.avi`. If you're using webcam, you may want to change `TASK: emergence` to `TASK: ''` in the config, as the system misbehaves when it's asked to compute emergence on video that does not look as expected.  
 
 7. Enable the config via environment variable, and run the server
+Instructions for Mac users:
+
 ```zsh
 CONFIG_PATH='./camera/config/default.yml' python3 camera/server/server.py local
 ```
-or
+or 
 ```zsh
 export CONFIG_PATH='./camera/config/default.yml'
 python3 camera/server/server.py local
 ```
+Instructions for Windows users:
+
 8. Visit page at `localhost:8888` and <u>Start tracking</u>.
 
 > **Note**: the above instructions normally work very well on Linux and Mac. We have not had a chance yet to develop via Windows, so if you use Windows please let me know if you have any troubles, and we will find a solution. If you have figured out your own workflow please do not hesitate to update this page.
