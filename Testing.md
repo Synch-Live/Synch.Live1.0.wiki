@@ -23,14 +23,19 @@ with Netcat (`nc`) on port 65432.
 ### Sync test
 #### Start
 
-This test consists of chaotic blinks for 25 seconds which slowly align
-themselves until they sync. Then they keep on blinking periodically for
-another 100 seconds.
+This test consists of chaotic blinks for several seconds which slowly align
+themselves until they sync. Then they keep on blinking periodically in phase
+for another few seconds.
+
+The script sets up a `cron` job to start `mockloop.py` at exactly the same
+time on the hats. `mockloop.py` decrements the randomness in the blinks by
+0.1 seconds every several blinks, until the randomness reaches 0. If the
+clocks are synchronised, then the blinks should be in sync at this point.
 
     ansible-playbook test_lights.yml -t start -f 10
 
 #### Stop
 
-To turn off all LEDs blinking and remove cronjob
+To turn off all LEDs blinking and remove `cron` job:
 
     ansible-playbook test_lights.yml -t stop -f 10
