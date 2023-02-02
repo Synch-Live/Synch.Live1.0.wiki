@@ -207,3 +207,25 @@ Host observer
   IdentityFile /home/m/.ssh/ansible
   IdentitiesOnly yes
 ```
+
+
+### SSH config (Windows)
+Now that everything is up and running, a few words about SSH. All devices have username `pi` and the same password. It is recommended to use SSH keys rather than typing the password in, and it would be best if each developer has an SSH key specifically for SL and nothing else. The keys can be generated in terminal by 
+```zsh
+ssh-keygen
+```
+Press Enter to leave the subsquent options at defaults. A passphrase is optional but is more secure. Make sure you remember your passphrase as it will be needed each time a connection is made! 
+The private and public keys are stored in the following folder: C:\User[YourUserName].ssh
+
+Add your public key, stored in the .pub file, to the relevant hosts by (e.g., for `observer`) ssh-ing into the host, e.g. the observer and using the following commands:
+```zsh
+ls -a
+cd .ssh
+vim authorized_keys
+```
+To login using Putty, carry out the following instructions:
+1. Connect to the Synch.Live WiFi network.
+2. Open Putty and put the host name in the "Host Name (or IP address" field.
+3. Under the "Data" tab, enter pi as the username.
+4. Under the "SSH" tab, and then the "Auth" tab, browse for your SSH key. Instructions for converting your existing private key to a Putty private key (.ppk) are at: 
+5. If the isntructions for the SSH key don't work, use the password to login as provided by your supervisor contact.
