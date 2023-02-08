@@ -227,5 +227,5 @@ To login using Putty, carry out the following instructions:
 1. Connect to the Synch.Live WiFi network.
 2. Open Putty and put the host name in the "Host Name (or IP address" field.
 3. Under the "Data" tab, enter pi as the username.
-4. Under the "SSH" tab, and then the "Auth" tab, browse for your SSH key. Instructions for converting your existing private key to a Putty private key (.ppk) are at: 
+4. Under the "SSH" tab, and then the "Auth" tab, browse for your SSH key. Instructions for converting your existing private key to a Putty private key (.ppk) are at: [here](https://www.simplified.guide/putty/convert-ssh-key-to-ppk)
 5. If the isntructions for the SSH key don't work, use the password to login as provided by your supervisor contact.
