@@ -229,3 +229,21 @@ To login using Putty, carry out the following instructions:
 3. Under the "Data" tab, enter pi as the username.
 4. Under the "SSH" tab, and then the "Auth" tab, browse for your SSH key. Instructions for converting your existing private key to a Putty private key (.ppk) are [here](https://www.simplified.guide/putty/convert-ssh-key-to-ppk)
 5. If the instructions for the SSH key don't work, use the password to login as provided by your supervisor contact.
+
+### File transfer/editing via WinSCP (Windows)
+In order to access the Hats via WinSCP, do the following:
+1. Open WinSCP.
+2. Enter the "Host name" as the hat name, e.g. "player 4". Enter the "Port number" as 22. Enter the "User name" as pi.
+3. Enter the password, as provided by your supervisor.
+4. Click "Advanced".
+5. Under the "Connection" tab, go to "Tunnel".
+6. Enter the "Host name" as "synchlive.ddns.net". Enter the "Port number" as 1984. Enter the "User name" as pi. For the "Private key file" field, find your .ppk file which provides your private key as a Putty private key.
+7. Click "OK" at the bottom of the window.
+8. Click "Save". Make sure the "Save password" checkbox is ticked on the popup that appears. Then click "OK".
+9. From now on, you can just click on the hat name on the left-hand pane, and click "login" to view, edit and transfer files on the hat.
+
+In order to access the Observer via WinSCP, do the following:
+1. Open WinSCP.
+2. Enter the "Host name" as the observer. Enter the "Port number" as 22. Enter the "User name" as pi. Enter the "Password" as provided by your supervisor. This should be the same password as from Step 3 above.
+3. Click "Save". Make sure the "Save password" checkbox is ticked on the popup that appears. Then click "OK".
+4. From now on, you can just click on "observer" on the left-hand pane, and click "login" to view, edit and transfer files on the observer.
