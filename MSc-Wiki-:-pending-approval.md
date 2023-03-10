@@ -57,7 +57,7 @@ flask --app synch_live.camera.server run --debug
 
  1. Clone the Observer branch **[LINK]**
  2. Go to the `python/` folder and create a virtual environment. If you want to use a single virtual environment for all of your Synch.Live work, then make sure it uses Python 3.10 (which is required to run the `openCV` package successfully on the Observer).  
- 3. Install the requirements **CHECK WHERE**
+ 3. Install the requirements - [requirements.txt](https://github.com/Synch-Live/Synch.Live1.0/blob/hats/python/leds/requirements.txt)
  4. The Hat app is designed to run on the hats, and therefore has some imported packages that control the hardware. To run this in development mode, you need to comment out the lines in `leds/server/server.py` that relate to `WS2801Headset`. You will also need to comment out all of the routese that contain `leds.` (this is all of the routes after `"/main"`).
  5. Run the app as follows:
  ```
