@@ -70,4 +70,4 @@ flask --app synch_live.camera.server run --debug
 
  # Troubleshooting
 
-Some recent versions of macOS utilise port 5000 for AirPlay receiver. This can interfere with running the Flask app on port 5000. Sometimes this does not lead to a port-in-use error; the app just fails to load. If you are having mysterious errors on a Mac, check whether anything is listenting on your port 5000. If it is, switch off AirPlay receiver (Google to find how to do this on your specific machine).
+Some recent versions of macOS utilise port 5000 for AirPlay receiver. This can interfere with running the Flask app on port 5000. Sometimes this does not lead to a port-in-use error; the app just fails to load. If you are having mysterious errors on a Mac, check whether anything is listening on your port 5000. If it is, switch off AirPlay receiver (Google to find how to do this on your specific machine).
