@@ -53,7 +53,9 @@ flask --app synch_live.camera.server run --debug
 8. Navigate around the app. You should be able to run a test video.
 
 ## Hat dev
- **[LINK HERE TO MAIN HAT REPO FOR DETAILED READMES]**
+[Hats server code](https://github.com/Synch-Live/Synch.Live1.0/tree/hats/python/leds/server)
+
+[Hats LEDs code](https://github.com/Synch-Live/Synch.Live1.0/tree/hats/python/leds)
 
  1. Clone the Observer branch **[LINK]**
  2. Go to the `python/` folder and create a virtual environment. If you want to use a single virtual environment for all of your Synch.Live work, then make sure it uses Python 3.10 (which is required to run the `openCV` package successfully on the Observer).  
