@@ -22,7 +22,7 @@ This section assumes that the system is already set-up with the latest Observer 
 ### Hats only
 If you just want to play with the hats and not the Observer, then simply follow the steps above but do not turn on the Observer. The last 3 digits of the IP address correspond to the number of the hat that you have, which is shown on the hat itself. For example, if you have Hat 5, then go to http://192.168.100.105:5000/.
 
-# Develompent mode
+# Development mode
 The Synch.Live system is made up of two linked apps: one for the Observer, and one for the Hats. The apps are linked by URLs in the Home page of each app. You can work on the Observer or Hat apps without being connected to the hardware. You cannot easily mock the fully connected Observer + Hat system in develompent mode (in theory, you could run the Hat and Observer apps from different ports on your laptop and switch between them; this would require changing the hard-coded URLs in each app).
 
 ## Observer dev
