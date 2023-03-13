@@ -31,7 +31,7 @@ The Synch.Live system is made up of two linked apps: one for the Observer, and o
 See the Observer branch [here](https://github.com/Synch-Live/Synch.Live1.0/tree/observer_pi) for more detailed information.
 
 1. Clone the Observer branch [here](https://github.com/Synch-Live/Synch.Live1.0/tree/observer_pi)
-2. Go to the `python/` folder and create a virtual environment with Python 3.10. This specific version of Python is required to run the `openCV` package successfully. 
+2. Go to the `python/` folder and create a virtual environment with Python 3.7. This specific version of Python is required to run the `openCV` package successfully on the Observer Pi. If you use a more recent version of Python, you may have trouble getting your code to run when you move it over to the Observer. 
 3. Install the requirements by running the following code **from within your virtual environment** (notice the full stop after the e):
 ```
 cd Synch.Live1.0/python
