@@ -10,7 +10,8 @@ Synch.Live can be run in two modes: *live experiment* mode or *development* mode
 # Live experiment mode
 You can run the Synch.Live experiment without installing anything on your laptop. You need different bits of kit depending on whether you want to run the **full experiment**, or just play with the **hats**.
 
-This section assumes that the system is already set-up with the latest Observer and hat code. For more detail on setting up the system, go to **[MAKE LINK: OBSERVER / HATS]**.
+
+This section assumes that the system is already set-up with the latest Observer and hat code. For more detail on setting up the system, see [here]((https://github.com/Synch-Live/Synch.Live1.0/tree/observer_pi)) for the Observer and [here]((https://github.com/Synch-Live/Synch.Live1.0/tree/hats)) for the hats.
 
 ### Full experiment
 1. Switch on all of the hardware devices: Observer, Hats, and Router. Give them a minute or two to boot.
