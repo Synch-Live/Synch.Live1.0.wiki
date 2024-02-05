@@ -1,6 +1,6 @@
 ### Synch.Live front-end improvements
 
-Pull requests have been merged into the original repository mearlboro/Synch.Live and synced here.
+Pull requests have been merged into the original repository [mearlboro/Synch.Live](https://github.com/mearlboro/Synch.Live) and synced here.
 
 A `synch_live` package has been created for the `camera` and `leds` module, now located in `python/synch_live`. Requirements are in `python/pyproject.toml`.
 
